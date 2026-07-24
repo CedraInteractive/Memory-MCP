@@ -1,0 +1,26 @@
+{
+  "name": "memory-mcp",
+  "version": "1.0.0",
+  "description": "Shared, live team memory for Claude — a remote MCP server on Cloudflare Workers + D1",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/lib.test.ts",
+    "typecheck": "tsc --noEmit",
+    "db:init": "wrangler d1 execute memory-mcp --file=./schema.sql --remote",
+    "db:init:local": "wrangler d1 execute memory-mcp --file=./schema.sql --local",
+    "inspect": "npx @modelcontextprotocol/inspector@latest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "agents": "^0.0.90",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260721.1",
+    "typescript": "^5.6.0",
+    "wrangler": "^4.20.0"
+  }
+}

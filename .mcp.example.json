@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "memory": {
+      "type": "http",
+      "url": "https://memory-mcp.<YOUR_SUBDOMAIN>.workers.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MEMORY_MCP_TOKEN}"
+      }
+    }
+  }
+}
